@@ -10,6 +10,9 @@ Advantages:
 * Parallel lookup/routing mechanism (avoids bottlenecks)
 * Many implementations exist for all kinds of languages
 
+Disadvantages:
+* Key,value pairs expire 24 hours after the original publication
+
 ## TomP2P
 
 http://tomp2p.net/
