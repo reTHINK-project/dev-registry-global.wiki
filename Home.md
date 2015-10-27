@@ -2,7 +2,14 @@ Welcome to the dev-registry-global wiki!
 
 DHT Options:
 
-# TomP2P
+# Kademlia
+
+Advantages:
+* Fast XOR-based routing
+* Well known, powerful DHT
+* Many implementations exist for all kinds of languages
+
+## TomP2P
 
 http://tomp2p.net/
 
@@ -15,22 +22,31 @@ Disadvantages:
 
 # Chord
 
+Advantages:
+* Well known, powerful DHT
+* Many implementations exist for all kinds of languages
+
+## MIT Chord
+
 https://github.com/sit/dht/wiki
 
 Advantages:
-* Well known, powerful DHT
-* Many implementations exist
+* Well known implementation
 
 Disadvantages:
 * No code updates for the original MIT-version in the past 8 years !
 
-# BitTorrent:
-
-https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients
+# BitTorrent
 
 Advantages: 
 * Well known DHT implementation
 * Many client implementations exist
 
-Disadvantages:
-* Original client is closed source
+https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients
+
+## Vuze
+
+http://dev.vuze.com/
+
+# Pastry
+# CAN
