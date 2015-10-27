@@ -56,4 +56,13 @@ https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients
 http://dev.vuze.com/
 
 # Pastry
+
+#FreePastry
+
+http://www.freepastry.org/FreePastry/
+
+Disadvantages:
+* No code updates since March 2009
+
+
 # CAN
