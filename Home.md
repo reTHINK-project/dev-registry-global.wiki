@@ -7,6 +7,7 @@ DHT Options:
 Advantages:
 * Fast XOR-based routing
 * Well known, powerful DHT
+* Parallel lookup/routing mechanism (avoids bottlenecks)
 * Many implementations exist for all kinds of languages
 
 ## TomP2P
