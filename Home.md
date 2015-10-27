@@ -8,6 +8,7 @@ Advantages:
 * Fast XOR-based routing
 * Well known, powerful DHT
 * Parallel lookup/routing mechanism (avoids bottlenecks)
+* Only one routing mechanism from start to finish 
 * Many implementations exist for all kinds of languages
 
 Disadvantages:
