@@ -1,3 +1,7 @@
+0. try the new install shellscript install.sh
+
+otherwise:
+
 1. Compile project and copy it to the server, in this example to `/usr/local/gReg/*`
 
 2. `chmod` the entire folder to the user that should run the daemon. In this example `rethink`
