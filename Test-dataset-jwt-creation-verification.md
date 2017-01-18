@@ -1,3 +1,5 @@
+# DEPRECATED AS OF 0.3.0
+
 run TestDataset.java for a test. Example output:
 
 ```
