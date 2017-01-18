@@ -1,3 +1,5 @@
+# DEPRECATED AS OF 0.3.0
+
 Dockerfile:
 
     FROM ubuntu:14.04
