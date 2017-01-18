@@ -1,3 +1,5 @@
+# DEPRECATED AS OF 0.3.0
+
 0. try the new install shellscript install.sh
 
 otherwise:
